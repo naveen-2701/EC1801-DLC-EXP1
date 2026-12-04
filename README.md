@@ -111,7 +111,8 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
-<img width="1920" height="1080" alt="Screenshot 2026-10-15 142833" src="https://github.com/user-attachments/assets/c74cf406-ecf1-4066-b90a-522b4cd977d4" />
+<img width="1600" height="861" alt="exp no 01 DIGITAL" src="https://github.com/user-attachments/assets/4d1fb514-8f2f-402b-a3f3-6befa59358de" />
+
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
